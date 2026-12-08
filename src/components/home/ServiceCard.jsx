@@ -1,3 +1,4 @@
+// src/components/home/ServiceCard.jsx
 import { Link } from 'react-router-dom';
 import images from '../../assets/images/imagesIndex';
 import { servicePath } from '../../data/services';
@@ -5,7 +6,7 @@ import { servicePath } from '../../data/services';
 export default function ServiceCard({ service }) {
   return (
     <article className="serviceCard">
-      <Link className="mainGrid__link" to={servicePath(service)}>
+      <div className="mainGrid__link">
         <div className="serviceCard__imageWrapper">
           <img
             loading="lazy"
@@ -23,7 +24,11 @@ export default function ServiceCard({ service }) {
           <p className="serviceCard__description">{service.summary}</p>
 
           <div className="serviceCard__footer">
-            <span className="serviceCard__action">
+            <Link
+              to={servicePath(service)}
+              className="serviceCard__action"
+              aria-label={'Ver trámite: ' + service.title}
+            >
               Ver trámite
               <svg
                 width="18"
@@ -39,10 +44,10 @@ export default function ServiceCard({ service }) {
                 <line x1="5" y1="12" x2="19" y2="12" />
                 <polyline points="12 5 19 12 12 19" />
               </svg>
-            </span>
+            </Link>
           </div>
         </div>
-      </Link>
+      </div>
     </article>
   );
 }

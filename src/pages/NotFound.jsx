@@ -1,3 +1,4 @@
+// src/pages/NotFound.jsx
 import { Link } from 'react-router-dom';
 import Seo from '../components/seo/Seo';
 import { SERVICES, servicePath } from '../data/services';

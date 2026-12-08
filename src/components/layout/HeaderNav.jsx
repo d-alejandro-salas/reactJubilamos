@@ -1,3 +1,4 @@
+// src/components/layout/HeaderNav.jsx
 import { NavLink } from 'react-router-dom';
 
 // `to` = ruta interna (NavLink) · `href` = ancla dentro de la página (footer)

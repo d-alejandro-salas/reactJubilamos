@@ -1,3 +1,4 @@
+// src/pages/Contacto.jsx
 import ContactForm from '../components/contact/ContactForm';
 import Seo from '../components/seo/Seo';
 import MapEmbed from '../components/ui/MapEmbed';

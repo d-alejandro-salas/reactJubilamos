@@ -74,6 +74,7 @@ main {
    2. LA TARJETA INDIVIDUAL (SERVICE CARD)
    ======================================================== */
 .serviceCard {
+  position: relative;
   background-color: #ffffff;
   border-radius: 16px;
   overflow: hidden;
@@ -385,6 +386,14 @@ main {
     border-radius: 8px;
     background-color: #f0fdfa;
     transition: all 0.25s ease;
+    text-decoration: none;
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
 
     svg {
       transition: transform 0.25s ease;

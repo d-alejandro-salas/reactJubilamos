@@ -1,3 +1,4 @@
+// src/routes/AppRoutes.jsx
 import { Route, Routes } from 'react-router-dom';
 import { SERVICES, servicePath } from '../data/services';
 import Contacto from '../pages/Contacto';

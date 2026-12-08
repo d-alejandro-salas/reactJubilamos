@@ -1,3 +1,4 @@
+// src/components/home/WellnessBanner.jsx
 import { Link } from 'react-router-dom';
 
 const iconProps = {

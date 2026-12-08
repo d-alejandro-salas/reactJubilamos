@@ -1,3 +1,4 @@
+// src/components/home/ServicesSection.jsx
 import { useState } from 'react';
 import { CATEGORIES, SERVICES } from '../../data/services';
 import ServiceCard from './ServiceCard';

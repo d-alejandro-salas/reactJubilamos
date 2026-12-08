@@ -1,3 +1,4 @@
+// src/pages/HomePage.jsx
 import Seo from '../components/seo/Seo';
 import AnsesAlert from '../components/home/AnsesAlert';
 import ServicesSection from '../components/home/ServicesSection';

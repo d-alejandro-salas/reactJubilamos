@@ -1,3 +1,4 @@
+// src/components/home/AnsesAlert.jsx
 import { useRef } from 'react';
 import datosCelular from '../../assets/images/datosCelular.png';
 import datosEscritorio from '../../assets/images/datosEscritorio.png';

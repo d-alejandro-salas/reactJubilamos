@@ -1,3 +1,4 @@
+// src/pages/Nosotros.jsx
 import { Link } from 'react-router-dom';
 import Seo from '../components/seo/Seo';
 import PageCTA from '../components/ui/PageCta';

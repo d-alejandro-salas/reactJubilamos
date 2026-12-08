@@ -1,3 +1,4 @@
+// src/pages/PoliticaDePrivacidad.jsx
 import Seo from '../components/seo/Seo';
 
 const SECTIONS = [

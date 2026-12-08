@@ -1,3 +1,4 @@
+// src/components/layout/FooterSections.jsx
 import { FaArrowRight } from 'react-icons/fa6';
 import { Link, useLocation } from 'react-router-dom';
 import { CONTACT, EXTERNAL_SITES, SOCIAL_LINKS, mailUrl, telUrl } from '../../config/site';

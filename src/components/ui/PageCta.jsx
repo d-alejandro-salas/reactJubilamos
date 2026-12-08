@@ -1,3 +1,4 @@
+// src/components/ui/PageCta.jsx
 import { WHATSAPP_MESSAGES, telUrl, whatsappUrl } from '../../config/site';
 
 export default function PageCTA({ title = '¿Tenés dudas sobre este trámite?' }) {
