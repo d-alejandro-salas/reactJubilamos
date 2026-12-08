@@ -1,3 +1,4 @@
+// src/components/ui/ConsultationCta.jsx
 import { WHATSAPP_MESSAGES, telUrl, whatsappUrl } from '../../config/site';
 
 export default function ConsultationCTA() {

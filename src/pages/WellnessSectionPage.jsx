@@ -1,3 +1,4 @@
+// src/pages/WellnessSectionPage.jsx
 import Seo from '../components/seo/Seo';
 
 const PILLARS = [

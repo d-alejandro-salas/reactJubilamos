@@ -1,3 +1,4 @@
+// src/components/layout/Footer.jsx
 import { CONTACT, MAPS_LINK } from '../../config/site';
 import MapEmbed from '../ui/MapEmbed';
 import FooterDeveloper from './FooterDeveloper';

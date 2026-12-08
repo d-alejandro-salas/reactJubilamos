@@ -23,9 +23,9 @@ export const SERVICES = [
     image: 'reajustes',
     summary:
       'En nuestro país, 1 de cada 5 personas cobra menos de lo que le corresponde. Recordá siempre que es tu dinero el cual aportaste a lo largo de la vida y es tu derecho reclamarlo.',
-    seoTitle: 'Reajuste de haberes – Jubilamos',
+    seoTitle: 'Reajuste de haberes ANSES | Abogados previsionales | Jubilamos',
     seoDescription:
-      'Revisamos tu haber previsional, calculamos el monto correcto y promovemos el reclamo administrativo o judicial para actualizarlo.',
+      'Analizamos si su jubilación está correctamente liquidada y la viabilidad de iniciar un reajuste de haberes contra ANSES. Atención virtual en todo el país.',
     imageAlt: 'Reajuste de haberes previsionales',
     body: [
       `En nuestro país, 1 de cada 5 personas cobra menos de lo que le corresponde. Recordá siempre que es tu dinero, el cual aportaste a lo largo de la vida, y es tu derecho reclamarlo.`,

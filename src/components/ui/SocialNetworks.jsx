@@ -1,3 +1,4 @@
+// src/components/ui/SocialNetworks.jsx
 import { FaEnvelope, FaFacebookF, FaInstagram, FaWhatsapp, FaYoutube } from 'react-icons/fa6';
 import { SOCIAL_LINKS } from '../../config/site';
 

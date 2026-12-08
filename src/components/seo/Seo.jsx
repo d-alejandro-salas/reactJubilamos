@@ -1,3 +1,4 @@
+// src/components/seo/Seo.jsx
 import { Helmet } from 'react-helmet-async';
 import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from '../../config/site';
 

@@ -1,3 +1,4 @@
+// src/components/ui/BackToTopButton.jsx
 import useScrolledPast from '../../hooks/useScrolledPast';
 
 export default function BackToTopButton() {

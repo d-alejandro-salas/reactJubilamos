@@ -1,3 +1,4 @@
+// src/components/layout/FooterDeveloper.jsx
 import { FaReact } from 'react-icons/fa6';
 import { DEVELOPER } from '../../config/site';
 

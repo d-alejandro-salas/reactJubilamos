@@ -1,3 +1,4 @@
+// src/components/ui/WhatsAppButton.jsx
 import { FaWhatsapp } from 'react-icons/fa6';
 import { whatsappUrl } from '../../config/site';
 

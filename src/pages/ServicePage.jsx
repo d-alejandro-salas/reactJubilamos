@@ -1,3 +1,4 @@
+// src/pages/ServicePage.jsx
 import { Navigate, useLocation } from 'react-router-dom';
 import images from '../assets/images/imagesIndex';
 import PageCTA from '../components/ui/PageCta';
