@@ -1,5 +1,4 @@
 {
-  "nodeVersion": "24.x",
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
