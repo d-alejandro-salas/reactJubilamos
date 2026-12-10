@@ -1,5 +1,5 @@
 // src/routes/AppRoutes.jsx
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import { SERVICES, servicePath } from '../data/services';
 import Contacto from '../pages/Contacto';
 import HomePage from '../pages/HomePage';
@@ -15,6 +15,7 @@ export default function AppRoutes() {
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />
+      <Route path="/index.html" element={<Navigate to="/" replace />} />
       {SERVICES.map((service) => (
         <Route key={service.slug} path={servicePath(service)} element={<ServicePage service={service} />} />
       ))}
