@@ -10,12 +10,22 @@ const NAV_ITEMS = [
   { label: 'SITIOS DE INTERÉS', href: '#links' },
 ];
 
-export default function HeaderNav() {
+export default function HeaderNav({ open = false, onNavigate }) {
   return (
-    <nav aria-label="Principal">
+    <nav id="mainNav" className={open ? 'isOpen' : ''} aria-label="Principal">
       <ul>
         {NAV_ITEMS.map(({ label, to, href }) => (
-          <li key={label}>{to ? <NavLink to={to}>{label}</NavLink> : <a href={href}>{label}</a>}</li>
+          <li key={label}>
+            {to ? (
+              <NavLink to={to} onClick={onNavigate}>
+                {label}
+              </NavLink>
+            ) : (
+              <a href={href} onClick={onNavigate}>
+                {label}
+              </a>
+            )}
+          </li>
         ))}
       </ul>
     </nav>

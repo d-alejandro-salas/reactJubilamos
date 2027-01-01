@@ -1,7 +1,6 @@
 /* ========================================================
    Path: src/styles/_components.scss
-   Estilos de los componentes nuevos del refactor
-   (reemplazan los estilos inline que había en JSX)
+   Estilos de los componentes reutilizables
    ======================================================== */
 
 /* ---------- Accesibilidad ---------- */
@@ -70,6 +69,18 @@
       }
     }
   }
+
+  &__quiz {
+    margin: 2rem 0 0;
+    text-align: center;
+    font-size: 1.55rem;
+
+    a {
+      color: #0a7a83;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+  }
 }
 
 /* ---------- Listas con viñetas dentro de <main> ---------- */
@@ -86,10 +97,10 @@
 .formNotice {
   margin-top: 1.5rem;
   color: #475569;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
 
   &--small {
-    font-size: 1.25rem;
+    font-size: 1.4rem;
   }
 
   a {

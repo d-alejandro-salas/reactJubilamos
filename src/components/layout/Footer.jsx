@@ -1,10 +1,27 @@
 // src/components/layout/Footer.jsx
+import { Link } from 'react-router-dom';
 import { CONTACT, MAPS_LINK } from '../../config/site';
 import MapEmbed from '../ui/MapEmbed';
 import FooterDeveloper from './FooterDeveloper';
 import FooterSections from './FooterSections';
 
-export default function Footer() {
+export default function Footer({ minimal = false }) {
+  if (minimal) {
+    return (
+      <footer className="footerMinimal">
+        <div className="footerMinimal__inner">
+          <p>
+            <strong>Jubilamos</strong> – Estudio Jurídico de los Dres. Monti y Ferrara · {CONTACT.street},{' '}
+            {CONTACT.city} (atención con cita previa).
+          </p>
+          <p className="footerMinimal__links">
+            <Link to="/politica-de-privacidad">Política de Privacidad y Aviso Legal</Link>
+          </p>
+        </div>
+      </footer>
+    );
+  }
+
   return (
     <footer>
       <div className="footer__container">

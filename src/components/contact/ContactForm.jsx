@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { whatsappUrl } from '../../config/site';
 import { SERVICES } from '../../data/services';
+import { trackLead } from '../../utils/metaPixel';
 
 const INITIAL_VALUES = { name: '', phone: '', service: '', message: '' };
 
@@ -31,6 +32,7 @@ export default function ContactForm() {
 
   const handleSubmit = (event) => {
     event.preventDefault();
+    trackLead({ content_category: values.service || 'contacto_general', qualification: 'media' });
     window.open(whatsappUrl(buildMessage(values)), '_blank', 'noopener,noreferrer');
     setSent(true);
   };

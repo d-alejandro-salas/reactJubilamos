@@ -1,9 +1,10 @@
 // src/pages/HomePage.jsx
-import Seo from '../components/seo/Seo';
+import { Link } from 'react-router-dom';
 import AnsesAlert from '../components/home/AnsesAlert';
 import ServicesSection from '../components/home/ServicesSection';
-import ConsultationCTA from '../components/ui/ConsultationCta';
-import { CONTACT, SITE_URL, SOCIAL_LINKS, mailUrl, telUrl } from '../config/site';
+import Seo from '../components/seo/Seo';
+import { CONTACT, SITE_URL, SOCIAL_LINKS, WHATSAPP_MESSAGES, mailUrl, telUrl, whatsappUrl } from '../config/site';
+import { trackContact } from '../utils/metaPixel';
 
 const FEATURES = [
   { title: 'Entrevistas Virtuales:', text: 'Asesoramiento remoto sin necesidad de desplazarte' },
@@ -64,14 +65,63 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="heroCtaWrapper">
-            <ConsultationCTA />
+          <p className="heroSplitPrompt">Elegí cómo querés empezar tu consulta:</p>
+
+          <div className="heroSplit">
+            <Link
+              to="/consulta?para=directo"
+              className="heroSplitCard heroSplitCard--primary"
+              onClick={() => trackContact('hero_split_directo')}
+            >
+              <span className="heroSplitCard__eyebrow">
+                <span aria-hidden="true">👤</span> ES PARA MÍ
+              </span>
+              <strong className="heroSplitCard__title">Quiero jubilarme o revisar lo que cobro</strong>
+              <span className="heroSplitCard__desc">
+                Te guiamos con 3 preguntas simples y te conectamos directo por WhatsApp.
+              </span>
+              <span className="heroSplitCard__cta">Evaluar mi caso en 1 minuto →</span>
+            </Link>
+
+            <Link
+              to="/consulta?para=familiar"
+              className="heroSplitCard heroSplitCard--secondary"
+              onClick={() => trackContact('hero_split_familiar')}
+            >
+              <span className="heroSplitCard__eyebrow">
+                <span aria-hidden="true">👨‍👩‍👧</span> ES PARA UN FAMILIAR
+              </span>
+              <strong className="heroSplitCard__title">Consulto por mi mamá, papá u otro familiar</strong>
+              <span className="heroSplitCard__desc">
+                Analizamos aportes, reajustes, pensiones o sucesiones sin que tengan que viajar.
+              </span>
+              <span className="heroSplitCard__cta">Iniciar consulta guiada →</span>
+            </Link>
           </div>
 
-          <p className="heroContactNote">
-            Podés comunicarte también por teléfono al <a href={telUrl}>{CONTACT.phoneDisplay}</a> o vía mail a{' '}
-            <a href={mailUrl}>{CONTACT.email}</a>. Tu tranquilidad es nuestra prioridad.
-          </p>
+          <div className="heroSecondaryActions">
+            <a
+              href={telUrl}
+              className="heroSecondaryLink"
+              onClick={() => trackContact('phone_hero_cta')}
+            >
+              <span aria-hidden="true">📞</span> Llamanos al {CONTACT.phoneDisplay}
+            </a>
+            <span className="heroSecondarySep" aria-hidden="true">•</span>
+            <a
+              href={whatsappUrl(WHATSAPP_MESSAGES.interview)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="heroSecondaryLink"
+              onClick={() => trackContact('whatsapp_hero')}
+            >
+              <span aria-hidden="true">💬</span> WhatsApp directo
+            </a>
+            <span className="heroSecondarySep" aria-hidden="true">•</span>
+            <a href={mailUrl} className="heroSecondaryLink">
+              <span aria-hidden="true">✉️</span> {CONTACT.email}
+            </a>
+          </div>
         </div>
       </section>
 

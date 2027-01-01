@@ -2,6 +2,12 @@ export const SITE_URL = 'https://www.jubilamos.com.ar';
 export const SITE_NAME = 'Jubilamos';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-default.jpg`; // TODO: subir esta imagen a /public
 
+/**
+ * Pegá acá tu ID del Píxel de Meta (ej. '1234567890123456') cuando lo tengas listo.
+ * Mientras esté vacío no se inyecta ningún script ni se envían eventos.
+ */
+export const META_PIXEL_ID = '';
+
 export const CONTACT = {
   /** Formato internacional sin "+" (WhatsApp / tel:). Móvil argentino: 54 + 9 + área + número. */
   phone: '5491133213443',
@@ -48,5 +54,5 @@ export const EXTERNAL_SITES = [
   { label: 'PAMI', href: 'https://www.pami.org.ar/' },
 ];
 
-/** Rutas que no salen de SERVICES (se usan en el sitemap). */
-export const STATIC_PATHS = ['/', '/nosotros', '/contacto', '/articulos', '/politica-de-privacidad'];
+/** Rutas que no salen de SERVICES (se usan en el sitemap y prerender). */
+export const STATIC_PATHS = ['/', '/consulta', '/nosotros', '/contacto', '/articulos', '/politica-de-privacidad'];

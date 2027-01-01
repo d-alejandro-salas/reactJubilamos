@@ -29,3 +29,8 @@ dist-ssr
 *.sw?
 
 .vercel
+
+# Archivos temporales y empaquetados
+temporal.mjs
+*.zip
+codigo_completo.txt

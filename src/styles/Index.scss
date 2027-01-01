@@ -1,4 +1,4 @@
-﻿/* ========================================================
+/* ========================================================
    Path: src/styles/Index.scss
    Estilos Globales, Resets y Componentes Comunes
    ======================================================== */
@@ -10,6 +10,7 @@
 @use './contact';
 @use './nosotros';
 @use './components';
+@use './funnel';
 
 /* Reset general */
 *,
@@ -28,7 +29,7 @@ html {
 
 body {
   font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  font-size: 1.6rem; /* 16px base legible para todo el sitio */
+  font-size: 1.6rem;
   color: #1e293b;
   background-color: #f8fafc;
   margin: 0;
@@ -51,27 +52,24 @@ main {
   color: #1e293b;
   display: flex;
   flex-direction: column;
-  align-items: center; // Centra el contenedor de lectura
+  align-items: center;
 
-  // Ancho óptimo de lectura para no cansar la vista
   & > * {
     width: 100%;
     max-width: 900px;
   }
 
-  // Título de la página
   h1 {
     font-size: 3.4rem;
     margin-bottom: 2rem;
     text-align: center;
     text-transform: uppercase;
-    line-height: 1.25; 
+    line-height: 1.25;
     color: #0f172a;
     font-weight: 800;
     letter-spacing: -0.5px;
   }
 
-  // Foto principal de la página
   .pages__img {
     width: 100%;
     max-width: 65rem;
@@ -100,25 +98,23 @@ main {
     text-align: left;
   }
 
-  // Subtítulos principales (Requisitos, Moratorias, etc.)
   h3 {
     font-size: 2.2rem;
     color: #0f172a;
     font-weight: 700;
     margin-top: 4rem;
     margin-bottom: 1.2rem;
-    border-left: 4px solid #0a7a83; // Línea decorativa que da porte legal
+    border-left: 4px solid #0a7a83;
     padding-left: 1.2rem;
   }
 
-  // Subtítulos de casos especiales (Malvinas, Salud, etc.)
   h4 {
     font-size: 1.8rem;
     margin-top: 3rem;
     margin-bottom: 0.8rem;
     color: #0a7a83;
     font-weight: 700;
-    text-decoration: none !important; // Eliminamos el subrayado rígido
+    text-decoration: none !important;
   }
 }
 
@@ -153,8 +149,8 @@ main {
 
 .scrollTopBtn {
   position: fixed;
-  bottom: 9.5rem; /* Ubicado justo arriba de WhatsApp */
-  right: 3.2rem;   /* Mismo eje vertical que WhatsApp */
+  bottom: 9.5rem;
+  right: 3.2rem;
   width: 4.4rem;
   height: 4.4rem;
   border-radius: 50%;
@@ -215,8 +211,8 @@ main {
   }
 
   &--left {
-    color: #ffffff; 
-    background-color: #16a34a; /* Verde institucional sólido */
+    color: #ffffff;
+    background-color: #16a34a;
     border: 2px solid #16a34a;
 
     &:hover {
@@ -232,7 +228,7 @@ main {
     border: 2px solid #ffffff;
 
     &:hover {
-      background-color: #ffffff; 
+      background-color: #ffffff;
       color: #0f172a !important;
     }
   }

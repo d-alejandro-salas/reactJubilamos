@@ -1,0 +1,367 @@
+/* Path: src/styles/_funnel.scss */
+.consultaPage {
+  padding-top: 3.5rem;
+  padding-bottom: 5rem;
+}
+
+.consultaHero {
+  text-align: center;
+  margin-bottom: 2.8rem;
+
+  h1 {
+    font-size: clamp(2.6rem, 4vw, 3.8rem);
+    margin-bottom: 1.2rem;
+    text-transform: none;
+  }
+}
+
+.consultaBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.5rem 1.4rem;
+  border-radius: 999px;
+  background-color: #e6f4f1;
+  color: #093b3f;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1.6rem;
+
+  &__dot {
+    width: 0.9rem;
+    height: 0.9rem;
+    border-radius: 50%;
+    background-color: #16a34a;
+  }
+}
+
+.consultaSubtitle {
+  font-size: 1.85rem;
+  line-height: 1.6;
+  color: #334155;
+  text-align: center !important;
+  max-width: 68rem;
+  margin: 0 auto !important;
+}
+
+.funnelCard {
+  background-color: #ffffff;
+  border: 2px solid rgba(10, 122, 131, 0.22);
+  border-radius: 18px;
+  padding: 2.6rem 2rem;
+  box-shadow: 0 14px 35px -10px rgba(15, 23, 42, 0.12);
+  max-width: 74rem !important;
+
+  @media (min-width: 640px) {
+    padding: 3.4rem 3.2rem;
+  }
+
+  &__progress {
+    margin-bottom: 2.2rem;
+  }
+
+  &__stepText {
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #0a7a83;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.8rem;
+  }
+
+  &__bar {
+    width: 100%;
+    height: 0.8rem;
+    background-color: #e2e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  &__barFill {
+    height: 100%;
+    background-color: #16a34a;
+    border-radius: 999px;
+    transition: width 0.25s ease;
+  }
+}
+
+.funnelStep {
+  &__title {
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.3;
+    margin-bottom: 0.8rem;
+  }
+
+  &__subtitle {
+    font-size: 1.65rem;
+    color: #475569;
+    margin-bottom: 2.2rem !important;
+  }
+}
+
+.funnelOptions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+
+  &--grid {
+    @media (min-width: 640px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}
+
+.funnelOptionBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 100%;
+  min-height: 6rem;
+  padding: 1.5rem 1.8rem;
+  background-color: #f8fafc;
+  border: 2px solid #cbd5e1;
+  border-radius: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #f0fdfa;
+    border-color: #0a7a83;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(10, 122, 131, 0.12);
+  }
+
+  &__title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.35;
+  }
+
+  &__hint {
+    font-size: 1.45rem;
+    color: #475569;
+    line-height: 1.4;
+  }
+}
+
+.funnelBackBtn {
+  margin-top: 2rem;
+  background: none;
+  border: none;
+  color: #475569;
+  font-size: 1.55rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.4rem 0;
+  text-decoration: underline;
+
+  &:hover {
+    color: #0f172a;
+  }
+}
+
+.funnelSummary {
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 1.6rem 1.8rem;
+  margin-bottom: 2rem;
+
+  p {
+    margin-bottom: 0.6rem !important;
+    font-size: 1.65rem;
+    color: #1e293b;
+
+    &:last-child {
+      margin-bottom: 0 !important;
+    }
+  }
+}
+
+.funnelNotice {
+  background-color: #fffbeb;
+  border: 1px solid #fcd34d;
+  border-left: 4px solid #d97706;
+  border-radius: 10px;
+  padding: 1.4rem 1.6rem;
+  font-size: 1.55rem !important;
+  color: #78350f !important;
+  margin-bottom: 2rem !important;
+}
+
+.funnelNameField {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+
+  label {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #0f172a;
+  }
+
+  input {
+    width: 100%;
+    padding: 1.3rem 1.5rem;
+    font-size: 1.7rem;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #0f172a;
+
+    &:focus {
+      border-color: #16a34a;
+      outline: none;
+    }
+  }
+}
+
+.funnelActions {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+
+  @media (min-width: 600px) {
+    flex-direction: row;
+  }
+}
+
+.funnelSubmitBtn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 1.6rem 2.2rem;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #ffffff;
+  background-color: #16a34a;
+  border: 2px solid #16a34a;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    background-color: #15803d;
+    border-color: #15803d;
+    transform: translateY(-2px);
+  }
+}
+
+.funnelCallBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 1.6rem 2rem;
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 2px solid #0f172a;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    background-color: #0f172a;
+    color: #ffffff;
+  }
+}
+
+.funnelFooterLinks {
+  margin-top: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  .funnelBackBtn {
+    margin-top: 0;
+    align-self: flex-start;
+  }
+}
+
+.funnelPrivacy {
+  font-size: 1.4rem !important;
+  color: #64748b !important;
+  margin-bottom: 0 !important;
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}
+
+.consultaTrust {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.6rem;
+  margin-top: 3.5rem;
+  max-width: 74rem !important;
+
+  @media (min-width: 700px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  &__item {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 2rem 1.8rem;
+
+    h3 {
+      margin: 0 0 0.6rem !important;
+      padding: 0 !important;
+      border: none !important;
+      font-size: 1.7rem !important;
+      color: #093b3f !important;
+    }
+
+    p {
+      margin-bottom: 0 !important;
+      font-size: 1.5rem !important;
+      line-height: 1.5;
+    }
+  }
+}
+
+.consultaHomeLink {
+  margin-top: 2.8rem !important;
+  text-align: center !important;
+  font-size: 1.55rem !important;
+
+  a {
+    color: #0a7a83;
+    font-weight: 700;
+    text-decoration: underline;
+  }
+}
+
+footer.footerMinimal {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+
+  .footerMinimal__inner {
+    max-width: 900px;
+    margin: 0 auto;
+
+    p {
+      margin-bottom: 0.6rem;
+      font-size: 1.4rem;
+      text-align: center !important;
+    }
+
+    .footerMinimal__links {
+      margin-bottom: 0;
+    }
+  }
+}
