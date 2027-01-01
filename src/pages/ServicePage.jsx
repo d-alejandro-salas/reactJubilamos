@@ -1,8 +1,8 @@
 // src/pages/ServicePage.jsx
 import { Navigate, useLocation } from 'react-router-dom';
 import images from '../assets/images/imagesIndex';
-import PageCTA from '../components/ui/PageCta';
 import Seo from '../components/seo/Seo';
+import PageCTA from '../components/ui/PageCta';
 import { servicePath } from '../data/services';
 
 function Section({ level = 4, heading, paragraphs }) {
@@ -45,7 +45,7 @@ export default function ServicePage({ service }) {
           <Section key={section.heading} {...section} />
         ))}
 
-        <PageCTA />
+        <PageCTA serviceTitle={service.title} />
       </main>
     </>
   );

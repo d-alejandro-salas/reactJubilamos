@@ -1,25 +1,16 @@
-﻿/* Path: src\styles\_contact.scss */
-/* src/styles/_contact.scss */
+/* Path: src/styles/_contact.scss */
 @use "sass:color";
 @use "./variables" as v;
 
-/* ===========================
-   VARIABLES LOCALES DEL FORMULARIO
-   =========================== */
-$ink: #222;      // Texto principal
-$muted: #666;    // Texto secundario
-$border: color.scale(v.$headerFooterBackground, $lightness: 60%); // Borde gris claro
-$focus: v.$mainGreen; // Color de enfoque (verde)
-$ring: rgba($focus, .25); // Sombra de enfoque
+$ink: #222;
+$muted: #666;
+$border: color.scale(v.$headerFooterBackground, $lightness: 60%);
+$focus: v.$mainGreen;
+$ring: rgba($focus, .25);
 
-/* ===========================
-   ESTRUCTURA GENERAL DE LA PÃGINA
-   =========================== */
 .contactPage {
-  // Variable para unificar el ancho mÃ¡ximo de los contenedores
   --container-width: min(820px, 92%);
 
-  // Aplica el ancho y centrado a todos los hijos directos de .contactPage
   & > * {
     width: 100%;
     max-width: var(--container-width);
@@ -27,21 +18,16 @@ $ring: rgba($focus, .25); // Sombra de enfoque
     margin-right: auto;
   }
 
-  // Estilo para el mapa de Google Maps
   iframe {
-    aspect-ratio: 16 / 9; // Mantiene la proporciÃ³n del video
+    aspect-ratio: 16 / 9;
     height: auto;
     margin-top: 2rem;
-    border: none; // Sin borde
-    border-radius: .8rem; // Bordes redondeados consistentes
+    border: none;
+    border-radius: .8rem;
   }
 }
 
-/* ===========================
-   FORMULARIO DE CONTACTO
-   =========================== */
 form {
-  // Estilos del contenedor del formulario (tarjeta)
   background: #fff;
   color: $ink;
   padding: 2.5rem;
@@ -66,7 +52,6 @@ form {
     margin: 0 0 2rem;
   }
 
-  // Contenedor para cada campo (label + input)
   .form-group {
     display: grid;
     gap: .5rem;
@@ -74,7 +59,7 @@ form {
   }
 
   label {
-    font-size: 1.5rem;
+    font-size: 1.6rem;
     font-weight: 600;
   }
 
@@ -86,9 +71,9 @@ form {
     background: #fff;
     border: 1px solid $border;
     border-radius: 8px;
-    padding: 1rem 1.5rem;
-    font-size: 1.25rem;
-    line-height: 1.4;
+    padding: 1.1rem 1.5rem;
+    font-size: 1.6rem;
+    line-height: 1.45;
     outline: none;
     transition: border-color .15s ease, box-shadow .15s ease;
 
@@ -103,12 +88,11 @@ form {
     min-height: 160px;
   }
 
-  // BotÃ³n de envÃ­o
   button {
     display: block;
     margin: 1.5rem auto 0;
-    padding: 1.2rem 2.8rem;
-    font-size: 1.25rem;
+    padding: 1.3rem 2.8rem;
+    font-size: 1.6rem;
     font-weight: 700;
     border-radius: 10px;
     border: 2px solid $focus;
@@ -123,7 +107,6 @@ form {
   }
 }
 
-// Layout de 2 columnas para pantallas grandes
 @media (min-width: 860px) {
   form .row-2 {
     display: grid;
@@ -132,15 +115,12 @@ form {
   }
 }
 
-/* ===========================
-   TARJETA DE REDES SOCIALES
-   =========================== */
-.socialCard { // <-- CORREGIDO a camelCase como pediste
+.socialCard {
   background-color: #fff;
   border-radius: .8rem;
   border: 1px solid #ddd;
   padding: 2.5rem 2rem;
-  text-align: center; // Mantenemos centrado para el H3 y los Ã­conos
+  text-align: center;
   margin-top: 2rem;
   box-shadow: 0 4px 12px rgba(0,0,0,.08);
 
@@ -153,8 +133,8 @@ form {
   p {
     text-align: justify!important;
     margin-bottom: 2.5rem;
-    max-width: 50ch; // Mantenemos esto para que las lÃ­neas no sean muy largas
-    margin-left: auto;  // Esto asegura que el bloque del pÃ¡rrafo estÃ© centrado
-    margin-right: auto; // si su max-width es menor que el contenedor.
+    max-width: 50ch;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
